@@ -1,0 +1,11 @@
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\bin\Debug\kpz-lab12-unit-test.exe.config
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\bin\Debug\kpz-lab12-unit-test.exe
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\bin\Debug\kpz-lab12-unit-test.pdb
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.csproj.AssemblyReference.cache
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz_lab12_unit_test.Properties.Resources.resources
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.csproj.GenerateResource.cache
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.csproj.CoreCompileInputs.cache
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.exe
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.pdb
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz-lab12-unit-test.exe.config
+D:\labs\visual studio\kpz-lab12-unit-test\kpz-lab12-unit-test\obj\Debug\kpz_lab12_unit_test.Main.resources
